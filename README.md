@@ -1,3 +1,5 @@
+
+
 # Chat Vector: A Simple Approach to Equip LLMs with Instruction Following and Model Alignment in New Languages
 
 <p align="center">
@@ -79,6 +81,7 @@ If the model does not generate text properly, consider fine-tuning the model wit
 To merge multiple chat vectors, use the following command:
 
 ```bash
+CP_MODEL_PATH=ckpt/llama3-8b_cp
 OUTPUT_PATH=ckpt/llama3-8b-cp_cv-llama3-openhermess
 CV1_PATH=ckpt_tv/llama3-8b-instruct
 CV2_PATH=ckpt_tv/llama3-8b-openhermess
